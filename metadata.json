@@ -1,0 +1,6 @@
+{
+  "name": "GeoParty",
+  "description": "Ein modernes Party-Webseite mit Geographie-Minispielen für mehrere Spieler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
